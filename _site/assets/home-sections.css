@@ -87,3 +87,29 @@
 .rev-grid .rev-body p{display:block;-webkit-line-clamp:unset;overflow:visible;max-height:none}
 .rev-grid .rev-av svg,.rev-score .rev-logo svg{width:22px;height:22px}
 .rev-grid .rev-stars svg{width:16px;height:16px}
+.aw-schemes .h-sec,.aw-scores .h-sec{color:var(--ink)}
+.aw-schemes{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.aw-schemes .eyebrow,.aw-scores .eyebrow,.aw-schemes .lead,.aw-scores .lead{color:var(--muted)}
+.aw-scores .lead a{color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.aw-list{display:grid;gap:18px;max-width:980px;margin-top:44px}
+.aw-row{display:grid;grid-template-columns:150px 1fr;gap:34px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:30px 34px;scroll-margin-top:110px}
+.aw-logo{display:flex;align-items:center;justify-content:center;aspect-ratio:1;background:var(--paper-2);border-radius:var(--r)}
+.aw-logo img{width:auto;height:72%;object-fit:contain}
+.aw-row h3{font-family:var(--display);font-size:1.35rem;font-weight:800;text-transform:uppercase;color:var(--ink)}
+.aw-stat{font-family:var(--display);font-weight:700;color:var(--brand-dp);margin:4px 0 10px}
+.aw-row p{color:var(--muted);font-size:.95rem}
+.aw-facts{list-style:none;display:flex;flex-wrap:wrap;gap:8px 22px;margin:14px 0 16px;padding:0}
+.aw-facts li{display:flex;align-items:center;gap:7px;font-size:.9rem;font-weight:600;color:var(--ink)}
+.aw-facts svg{width:16px;height:16px;flex:none;color:var(--brand-dp)}
+.aw-link{display:inline-flex;align-items:center;gap:7px;font-family:var(--display);font-weight:700;font-size:.9rem;color:var(--ink);border-bottom:1.5px solid var(--ink);padding-bottom:2px}
+.aw-link svg{width:15px;height:15px}
+.aw-scores{background:var(--paper-2);border-top:1px solid var(--line)}
+.aw-scores .see-all{margin-top:30px;display:flex;justify-content:center}
+@media(max-width:700px){.aw-row{grid-template-columns:1fr;gap:18px;padding:24px 20px}.aw-logo{width:110px}}
+.aw-schemes.aw-photo{position:relative;overflow:hidden;isolation:isolate;background:var(--ink);border-color:transparent}
+.aw-photo-bg{position:absolute;inset:0;z-index:-2;background-size:cover;background-position:center}
+.aw-photo-scrim{position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(var(--ink-rgb),.80) 0%,rgba(var(--ink-rgb),.70) 50%,rgba(var(--ink-rgb),.90) 100%)}
+.aw-schemes.aw-photo .eyebrow{color:var(--brand-lt)}
+.aw-schemes.aw-photo .h-sec{color:#fff}
+.aw-schemes.aw-photo .lead{color:var(--on-ink-2,rgba(255,255,255,.82))}
+.aw-schemes.aw-photo .aw-row{border-color:transparent;box-shadow:0 22px 50px -30px rgba(0,0,0,.6)}
