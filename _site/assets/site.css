@@ -633,6 +633,7 @@ blockquote footer{background:none;padding:0}
 .acc-strip-dup{display:none!important}
 @keyframes accStripSlide{to{transform:translateX(-50%)}}
 @media(max-width:680px) and (prefers-reduced-motion:reduce){.acc-strip--slide .wrap{overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}.acc-strip--slide .wrap::-webkit-scrollbar{display:none}.acc-strip--slide .acc-strip-track{animation:none!important;padding-inline:24px 0}.acc-strip.acc-strip--slide .acc-strip-track .acc-strip-dup{display:none!important}}
+@media(min-width:681px){.acc-strip a+.acc-strip-label{border-left:1px solid var(--card-line,rgba(0,0,0,.15));padding-left:40px}}
 .foot-accred .fa-badge.fa-cert{width:auto;border-radius:10px;padding:5px 8px}.foot-accred .fa-badge.fa-cert img{width:auto;height:42px}
 
 .hero-award{display:inline-flex;align-items:center;gap:9px;align-self:center;margin-bottom:18px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px);color:#fff;font-family:var(--font-display);font-weight:700;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;padding:8px 16px;border-radius:999px;transition:background .2s ease}
